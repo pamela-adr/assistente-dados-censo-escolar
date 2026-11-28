@@ -51,3 +51,12 @@ Os vídeos de demonstração do projeto estão disponíveis no Google Drive:
 ## Análise de casos de falha
 
 - `casos_de_falha.md` — análise de três exemplos em que as explicações geradas pelo Qwen 2.5 3B não corresponderam ao funcionamento das consultas SQL.
+
+## Integração contínua
+
+- **Status:** execução concluída com sucesso na tag `v1.0`.
+- **Fluxo:** Testes automatizados — GitHub Actions.
+- **Link da execução:** https://github.com/pamela-adr/assistente-dados-censo-escolar/actions/runs/46179638476
+- **Captura:** `integracao_continua.png`.
+- **Resultado:** todos os testes da execução foram aprovados.
+- **Evidência visual:** captura da execução verde do GitHub Actions.

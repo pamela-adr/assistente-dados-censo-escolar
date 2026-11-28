@@ -47,3 +47,7 @@ Os vídeos de demonstração do projeto estão disponíveis no Google Drive:
 
 \- `catalogo\_testes\_seguranca.md` — catálogo dos testes de segurança realizados.
 
+
+## Análise de casos de falha
+
+- `casos_de_falha.md` — análise de três exemplos em que as explicações geradas pelo Qwen 2.5 3B não corresponderam ao funcionamento das consultas SQL.

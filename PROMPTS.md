@@ -1,6 +1,8 @@
 # Registro de uso de inteligência artificial
 
-Este documento reúne interações com ferramentas de inteligência artificial utilizadas durante o desenvolvimento do Assistente de Dados Educacionais. O objetivo é registrar como essas ferramentas auxiliaram na implementação, nos testes e na análise do projeto.
+Este documento reúne interações com ferramentas de inteligência artificial utilizadas durante o desenvolvimento do Assistente de Dados Educacionais. O objetivo é registrar como essas ferramentas auxiliaram na implementação, nos testes e na análise do projeto. O ChatGPT foi utilizado como assistente de apoio ao desenvolvimento. Já o Qwen 2.5 3B, executado localmente pelo Ollama, é o modelo integrado ao produto e responsável por gerar as consultas SQL. Portanto, o ChatGPT não é uma dependência nem um componente da aplicação.
+
+Os prompts estão apresentados em forma resumida, e não como transcrições literais.
 
 ## 1. Leitura dos microdados do Censo Escolar
 

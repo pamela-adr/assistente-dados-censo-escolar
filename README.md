@@ -36,7 +36,8 @@ As tecnologias utilizadas no desenvolvimento foram:
 - **DuckDB:** utilizado para consultar os microdados do Censo Escolar.
 - **SQLGlot:** utilizado para analisar e validar as consultas SQL.
 - **Ollama:** utilizado para executar o modelo de inteligência artificial localmente.
-- **Qwen 2.5 3B:** modelo utilizado para interpretar as perguntas e gerar as consultas SQL.
+- **Qwen 2.5 3B:** modelo utilizado dentro da aplicação para interpretar as perguntas e gerar as consultas SQL.
+- **ChatGPT:** utilizado como assistente de IA de apoio durante o desenvolvimento, para esclarecer conceitos, discutir soluções, apoiar a análise de erros e orientar ajustes no código. Não faz parte da execução da aplicação.
 - **Streamlit:** utilizado para criar a interface da aplicação.
 
 ## 5. Funcionalidades desenvolvidas

@@ -2,6 +2,9 @@
 
 **Curso:** Análise e Desenvolvimento de Sistemas  
 **Disciplina:** Projeto Integrador
+**RA:** 2408194
+**Nome:** Pamela Adrielly da Silva
+**Curso:**EAD_PROINT_100.DD-ADS-PI-10-74.2026.74
 
 ---
 
